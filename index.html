@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DL Decoraciones Libra. Decoración, persianas, pisos, alfombras y servicios de limpieza desde 1987.">
+  <title>DL Decoraciones Libra | Tú Casa · Tú Moda · Tú Estilo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --verde:#182512;
+      --verde2:#26391c;
+      --verde3:#3d572b;
+      --dorado:#cda548;
+      --dorado2:#e5c76c;
+      --crema:#f7f3e9;
+      --blanco:#fff;
+      --texto:#24301e;
+      --gris:#6e746b;
+      --sombra:0 12px 35px rgba(0,0,0,.12);
+      --radio:18px;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      font-family:Montserrat,Arial,sans-serif;
+      color:var(--texto);
+      background:var(--crema);
+      line-height:1.6;
+    }
+    a{text-decoration:none;color:inherit}
+    img{width:100%;display:block}
+    .container{width:min(1180px,92%);margin:auto}
+
+    /* HEADER */
+    header{
+      position:sticky;top:0;z-index:1000;
+      background:rgba(24,37,18,.97);
+      border-bottom:1px solid rgba(229,199,108,.35);
+      backdrop-filter:blur(10px);
+    }
+    .nav{
+      min-height:78px;display:flex;align-items:center;
+      justify-content:space-between;gap:25px;
+    }
+    .logo{display:flex;align-items:center;gap:12px;color:#fff}
+    .logo-mark{
+      width:48px;height:48px;border:2px solid var(--dorado);
+      border-radius:50%;display:grid;place-items:center;
+      color:var(--dorado);font-size:25px;
+    }
+    .logo-text strong{display:block;font-family:"Playfair Display",serif;font-size:24px;line-height:1}
+    .logo-text span{font-size:10px;letter-spacing:2px;color:#e8e3d7}
+    nav ul{list-style:none;display:flex;gap:25px}
+    nav a{color:#fff;font-size:13px;font-weight:600}
+    nav a:hover{color:var(--dorado2)}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:8px;
+      padding:13px 20px;border-radius:8px;font-weight:700;font-size:13px;
+      border:1px solid var(--dorado);transition:.25s;cursor:pointer;
+    }
+    .btn-gold{background:var(--dorado);color:#1b2515}
+    .btn-gold:hover{background:var(--dorado2);transform:translateY(-2px)}
+    .btn-outline{color:#fff;background:transparent}
+    .btn-outline:hover{background:rgba(205,165,72,.12)}
+    .menu{display:none;color:#fff;font-size:27px;cursor:pointer}
+
+    /* HERO */
+    .hero{
+      min-height:650px;display:grid;align-items:center;
+      background:
+        linear-gradient(90deg,rgba(18,30,12,.98) 0%,rgba(18,30,12,.90) 38%,rgba(18,30,12,.18) 75%),
+        url("https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1800&q=85")
+        center/cover;
+      color:#fff;
+    }
+    .hero-content{padding:90px 0;max-width:610px}
+    .eyebrow{color:var(--dorado2);letter-spacing:5px;font-size:14px;font-weight:800;margin-bottom:12px}
+    h1{
+      font-family:"Playfair Display",serif;
+      font-size:clamp(48px,7vw,82px);line-height:.95;margin-bottom:18px;
+    }
+    h1 span{color:var(--dorado2)}
+    .tagline{font-family:"Playfair Display",serif;font-size:24px;margin-bottom:22px}
+    .hero p{color:#eee;max-width:570px;margin-bottom:30px}
+    .hero-buttons{display:flex;gap:12px;flex-wrap:wrap}
+
+    /* TITLES */
+    .section{padding:85px 0}
+    .section-title{text-align:center;margin-bottom:45px}
+    .section-title small{color:var(--dorado);letter-spacing:4px;font-weight:800}
+    .section-title h2{
+      font-family:"Playfair Display",serif;font-size:44px;
+      color:var(--verde);line-height:1.1;margin-top:5px;
+    }
+    .section-title p{color:var(--gris);max-width:680px;margin:12px auto 0}
+
+    /* SERVICES */
+    .services-grid{
+      display:grid;grid-template-columns:repeat(4,1fr);gap:20px;
+    }
+    .card{
+      background:#fff;border:1px solid #ded6c4;border-radius:var(--radio);
+      overflow:hidden;box-shadow:0 5px 18px rgba(30,40,25,.06);
+      transition:.25s;
+    }
+    .card:hover{transform:translateY(-6px);box-shadow:var(--sombra)}
+    .card-img{height:190px;object-fit:cover}
+    .card-body{padding:20px}
+    .icon{
+      width:48px;height:48px;background:var(--verde);color:var(--dorado2);
+      border:3px solid var(--crema);border-radius:50%;display:grid;place-items:center;
+      font-size:21px;margin-top:-44px;position:relative;margin-bottom:13px;
+    }
+    .card h3{font-size:16px;margin-bottom:7px}
+    .card p{font-size:13px;color:var(--gris)}
+
+    /* GALLERY */
+    .gallery{background:var(--verde);color:#fff}
+    .gallery .section-title h2{color:#fff}
+    .gallery .section-title p{color:#d7ddcf}
+    .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .gallery-item{position:relative;border-radius:14px;overflow:hidden;border:1px solid rgba(229,199,108,.45)}
+    .gallery-item img{height:210px;object-fit:cover;transition:.4s}
+    .gallery-item:hover img{transform:scale(1.05)}
+    .label{
+      position:absolute;top:12px;left:12px;background:rgba(24,37,18,.88);
+      color:#fff;padding:5px 9px;border-radius:5px;font-size:10px;font-weight:800;
+    }
+
+    /* WHY */
+    .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+    .why{text-align:center;padding:25px}
+    .why .big-icon{
+      width:65px;height:65px;margin:0 auto 15px;border-radius:50%;
+      display:grid;place-items:center;background:var(--verde);color:var(--dorado2);font-size:26px;
+    }
+    .why h3{font-size:16px;margin-bottom:7px}
+    .why p{font-size:13px;color:var(--gris)}
+
+    /* CONTACT */
+    .contact{background:#fff}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+    .contact-info h3{
+      font-family:"Playfair Display",serif;font-size:34px;color:var(--verde);margin-bottom:15px;
+    }
+    .contact-info>p{color:var(--gris);margin-bottom:25px}
+    .info-row{display:flex;gap:13px;margin:16px 0}
+    .info-icon{
+      flex:0 0 43px;height:43px;border-radius:50%;background:var(--verde);
+      color:var(--dorado2);display:grid;place-items:center;
+    }
+    .info-row strong{display:block}
+    .info-row span{font-size:13px;color:var(--gris)}
+    .form{
+      background:var(--crema);padding:28px;border-radius:var(--radio);
+      border:1px solid #ded6c4;
+    }
+    .form h3{font-size:20px;margin-bottom:18px}
+    input,select,textarea{
+      width:100%;padding:13px 14px;margin-bottom:12px;border:1px solid #d4cdbd;
+      border-radius:8px;background:#fff;font:inherit;font-size:14px;outline:none;
+    }
+    input:focus,select:focus,textarea:focus{border-color:var(--dorado)}
+    textarea{min-height:110px;resize:vertical}
+
+    /* FOOTER */
+    footer{background:#111b0d;color:#fff;padding:35px 0 20px;border-top:1px solid var(--dorado)}
+    .footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:30px}
+    footer h3{color:var(--dorado2);font-family:"Playfair Display",serif;margin-bottom:10px}
+    footer p,footer li{color:#c9cec3;font-size:13px}
+    footer ul{list-style:none}
+    footer li{margin:7px 0}
+    .copyright{text-align:center;border-top:1px solid rgba(255,255,255,.12);margin-top:25px;padding-top:18px;color:#9ea79a;font-size:12px}
+
+    @media(max-width:950px){
+      nav ul{gap:14px}
+      .services-grid,.gallery-grid{grid-template-columns:repeat(2,1fr)}
+      .why-grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:720px){
+      .menu{display:block}
+      nav{display:none;position:absolute;top:78px;left:0;right:0;background:var(--verde);padding:18px}
+      nav.open{display:block}
+      nav ul{flex-direction:column;gap:15px}
+      .nav>.btn{display:none}
+      .hero{min-height:620px;background-position:65% center}
+      .hero-content{padding:75px 0}
+      .hero p{font-size:14px}
+      .section{padding:65px 0}
+      .section-title h2{font-size:36px}
+      .services-grid,.gallery-grid,.why-grid,.contact-grid,.footer-grid{grid-template-columns:1fr}
+      .gallery-item img{height:240px}
+      .logo-text strong{font-size:20px}
+    }
+  </style>
+</head>
+
+<body>
+<header>
+  <div class="container nav">
+    <a class="logo" href="#inicio">
+      <div class="logo-mark">♎</div>
+      <div class="logo-text">
+        <strong>DL</strong>
+        <span>DECORACIONES LIBRA</span>
+      </div>
+    </a>
+
+    <div class="menu" onclick="toggleMenu()">☰</div>
+
+    <nav id="nav">
+      <ul>
+        <li><a href="#inicio">INICIO</a></li>
+        <li><a href="#servicios">SERVICIOS</a></li>
+        <li><a href="#galeria">GALERÍA</a></li>
+        <li><a href="#nosotros">NOSOTROS</a></li>
+        <li><a href="#contacto">CONTACTO</a></li>
+      </ul>
+    </nav>
+
+    <a class="btn btn-gold" href="#contacto">COTIZA AHORA</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="container hero-content">
+      <div class="eyebrow">DESDE 1987</div>
+      <h1>DL DECORACIONES <span>LIBRA</span></h1>
+      <div class="tagline">Tú Casa · Tú Moda · Tú Estilo</div>
+      <p>Más de 35 años transformando espacios y brindando soluciones de decoración y limpieza con calidad, elegancia y confianza.</p>
+      <div class="hero-buttons">
+        <a class="btn btn-gold" href="https://wa.me/525539502541?text=Hola%20DL%20Decoraciones%20Libra,%20quiero%20una%20cotizaci%C3%B3n.">💬 WHATSAPP</a>
+        <a class="btn btn-outline" href="tel:+525539502541">📞 LLAMAR</a>
+        <a class="btn btn-outline" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Rio+Venezuela+Colinas+del+Lago+Cuautitlan+Izcalli+Estado+de+Mexico">📍 CÓMO LLEGAR</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="servicios">
+    <div class="container">
+      <div class="section-title">
+        <small>NUESTROS</small>
+        <h2>SERVICIOS</h2>
+        <p>Soluciones para renovar, decorar y mantener tus espacios.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80" alt="Persianas">
+          <div class="card-body"><div class="icon">▤</div><h3>PERSIANAS</h3><p>Venta, instalación, reparación y mantenimiento.</p></div>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80" alt="Decoración de interiores">
+          <div class="card-body"><div class="icon">⌂</div><h3>DECORACIÓN DE INTERIORES</h3><p>Diseñamos espacios únicos que reflejan tu estilo.</p></div>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80" alt="Pisos">
+          <div class="card-body"><div class="icon">▦</div><h3>PISOS</h3><p>Instalación de pisos laminados, vinílicos, SPC y más.</p></div>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1600166898405-da9535204843?auto=format&fit=crop&w=900&q=80" alt="Alfombras y tapetes">
+          <div class="card-body"><div class="icon">▧</div><h3>ALFOMBRAS Y TAPETES</h3><p>Venta, instalación y limpieza profesional.</p></div>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80" alt="Lavado de salas">
+          <div class="card-body"><div class="icon">▰</div><h3>LAVADO DE SALAS</h3><p>Limpieza profunda que elimina manchas, ácaros y olores.</p></div>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=900&q=80" alt="Lavado de colchones">
+          <div class="card-body"><div class="icon">▰</div><h3>LAVADO DE COLCHONES</h3><p>Higiene y frescura para un descanso saludable.</p></div>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=900&q=80" alt="Lavado de alfombras">
+          <div class="card-body"><div class="icon">✦</div><h3>LAVADO DE ALFOMBRAS</h3><p>Eliminamos suciedad profunda y bacterias.</p></div>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=900&q=80" alt="Vestiduras de auto">
+          <div class="card-body"><div class="icon">🚗</div><h3>VESTIDURAS DE AUTO</h3><p>Dejamos como nuevas las vestiduras de tu vehículo.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section gallery" id="galeria">
+    <div class="container">
+      <div class="section-title">
+        <small>TRABAJOS</small>
+        <h2>ANTES Y DESPUÉS</h2>
+        <p>En esta sección podrás mostrar tus mejores trabajos reales.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item"><span class="label">ANTES / DESPUÉS</span><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80" alt="Trabajo de decoración"></div>
+        <div class="gallery-item"><span class="label">ANTES / DESPUÉS</span><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80" alt="Lavado de sala"></div>
+        <div class="gallery-item"><span class="label">ANTES / DESPUÉS</span><img src="https://images.unsplash.com/photo-1600166898405-da9535204843?auto=format&fit=crop&w=900&q=80" alt="Tapete"></div>
+        <div class="gallery-item"><span class="label">ANTES / DESPUÉS</span><img src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=900&q=80" alt="Colchón"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="nosotros">
+    <div class="container">
+      <div class="section-title">
+        <small>¿POR QUÉ</small>
+        <h2>ELEGIRNOS?</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why"><div class="big-icon">✓</div><h3>EXPERIENCIA</h3><p>Más de 35 años sirviendo con calidad.</p></div>
+        <div class="why"><div class="big-icon">★</div><h3>CALIDAD</h3><p>Materiales y productos de la mejor calidad.</p></div>
+        <div class="why"><div class="big-icon">♧</div><h3>CONFIANZA</h3><p>Trabajos garantizados y atención personalizada.</p></div>
+        <div class="why"><div class="big-icon">◷</div><h3>PUNTUALIDAD</h3><p>Cumplimos en tiempo y forma.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contacto">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <h3>Hablemos de tu proyecto</h3>
+        <p>Solicita una cotización para decoración, persianas, pisos o nuestros servicios de limpieza.</p>
+
+        <div class="info-row">
+          <div class="info-icon">💬</div>
+          <div><strong>WhatsApp</strong><span>55 39 50 25 41</span></div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon">📧</div>
+          <div><strong>Correo</strong><span>dldecoraciones16@gmail.com</span></div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon">📍</div>
+          <div><strong>Ubicación</strong><span>Río Venezuela, Colinas del Lago, Cuautitlán Izcalli, Estado de México</span></div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon">🕘</div>
+          <div><strong>Horarios</strong><span>Lunes a sábado: 9:00 AM – 7:00 PM<br>Domingo: 10:00 AM – 2:00 PM</span></div>
+        </div>
+      </div>
+
+      <form class="form" onsubmit="enviarWhatsApp(event)">
+        <h3>Solicita tu cotización</h3>
+        <input id="nombre" type="text" placeholder="Nombre" required>
+        <input id="telefono" type="tel" placeholder="Teléfono / WhatsApp" required>
+        <select id="servicio" required>
+          <option value="">Selecciona un servicio</option>
+          <option>Persianas</option>
+          <option>Decoración de interiores</option>
+          <option>Pisos</option>
+          <option>Alfombras y tapetes</option>
+          <option>Lavado de salas</option>
+          <option>Lavado de colchones</option>
+          <option>Lavado de alfombras</option>
+          <option>Vestiduras de auto</option>
+        </select>
+        <textarea id="mensaje" placeholder="Cuéntanos qué necesitas..."></textarea>
+        <button class="btn btn-gold" type="submit" style="width:100%">ENVIAR POR WHATSAPP</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <h3>DL Decoraciones Libra</h3>
+      <p>Tú Casa · Tú Moda · Tú Estilo</p>
+      <p>Desde 1987</p>
+    </div>
+    <div>
+      <h3>Contacto</h3>
+      <ul>
+        <li>📞 55 39 50 25 41</li>
+        <li>📧 dldecoraciones16@gmail.com</li>
+        <li>📍 Cuautitlán Izcalli, Edo. de México</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Servicios</h3>
+      <ul>
+        <li>Persianas y decoración</li>
+        <li>Pisos y alfombras</li>
+        <li>Lavado de salas</li>
+        <li>Lavado de colchones</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container copyright">© 2026 DL Decoraciones Libra. Todos los derechos reservados.</div>
+</footer>
+
+<script>
+  function toggleMenu(){
+    document.getElementById("nav").classList.toggle("open");
+  }
+
+  document.querySelectorAll("nav a").forEach(a=>{
+    a.addEventListener("click",()=>document.getElementById("nav").classList.remove("open"));
+  });
+
+  function enviarWhatsApp(e){
+    e.preventDefault();
+    const nombre = document.getElementById("nombre").value;
+    const telefono = document.getElementById("telefono").value;
+    const servicio = document.getElementById("servicio").value;
+    const mensaje = document.getElementById("mensaje").value;
+
+    const texto =
+      `Hola DL Decoraciones Libra.%0A%0A` +
+      `Nombre: ${encodeURIComponent(nombre)}%0A` +
+      `Teléfono: ${encodeURIComponent(telefono)}%0A` +
+      `Servicio: ${encodeURIComponent(servicio)}%0A` +
+      `Mensaje: ${encodeURIComponent(mensaje)}`;
+
+    window.open(`https://wa.me/525539502541?text=${texto}`, "_blank");
+  }
+</script>
+</body>
+</html>
